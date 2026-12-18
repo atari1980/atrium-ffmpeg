@@ -1,0 +1,14 @@
+FFmpeg 9.1, built 2026-12-18T18:52Z in ubuntu:22.04 by tools/ffmpeg/build-pinned.sh
+Image: docker.io/library/ubuntu@sha256:9040fa528ca1bf83869d9572c53fa2047335e980ac5606774b369d3363d97591
+Source: ffmpeg-9.1.tar.xz from https://ffmpeg.org/releases/, sha256 1a4d394ae63d190a526cd052eb4415c156b5c5e2df37efab41a7de0b8fde2433, signed by key FCF986EA15E6E293A5644F10B4322F04D67658D8
+Compilers: gcc (Ubuntu 11.4.0-1ubuntu1~22.04.5) 11.4.0; x86_64-w64-mingw32-gcc-win32 (GCC) 10-win32 20220113; NASM version 2.15.05
+zlib: Linux the system's libz.so.1; Windows linked in (libz-mingw-w64-dev	1.2.11+dfsg-4)
+Linux libraries need GLIBC_2.35 or newer.
+Windows DLLs import:
+  avutil-61.dll: bcrypt.dll KERNEL32.dll msvcrt.dll 
+  swresample-7.dll: KERNEL32.dll msvcrt.dll avutil-61.dll 
+  avcodec-63.dll: KERNEL32.dll msvcrt.dll avutil-61.dll swresample-7.dll 
+  avformat-63.dll: KERNEL32.dll msvcrt.dll avcodec-63.dll avutil-61.dll 
+Configure:
+linux-x86_64: configure --enable-shared --disable-static --disable-programs --disable-doc --disable-debug --disable-autodetect --enable-zlib  --disable-avdevice --disable-avfilter --disable-swscale --disable-network --disable-encoders --disable-muxers  --disable-filters --disable-devices --disable-hwaccels --enable-pic 
+windows-x86_64: configure --enable-shared --disable-static --disable-programs --disable-doc --disable-debug --disable-autodetect --enable-zlib  --disable-avdevice --disable-avfilter --disable-swscale --disable-network --disable-encoders --disable-muxers  --disable-filters --disable-devices --disable-hwaccels --target-os=mingw32 --arch=x86_64 --enable-cross-compile --cross-prefix=x86_64-w64-mingw32- --cc=x86_64-w64-mingw32-gcc-win32 --extra-ldflags=-static-libgcc 

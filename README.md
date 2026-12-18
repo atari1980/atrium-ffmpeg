@@ -1,10 +1,13 @@
 # FFmpeg for Atrium Fresco Lapis
 
 Builds of [FFmpeg](https://ffmpeg.org)'s avutil, swresample, avcodec and avformat libraries, used by the Atrium Fresco
-Lapis runtime to play games' movies. A game's build downloads the pinned release from here once and puts it in the
+Lapis runtime to play games' movies. A game's build downloads the pinned version from here once and puts it in the
 game's `ffmpeg` folder; nothing else of the runtime is here.
 
-## What is in a release
+## What is in a version's folder (e.g. `9.1/`)
+A new version is added as a new folder and never changed afterwards: the runtime's pin downloads by the commit that
+added it.
+
 - `atrium-ffmpeg-<version>-linux-x86_64.tar.xz`: the four libraries for Linux x86-64 (glibc 2.35 or newer, and the
   system's zlib, `libz.so.1`).
 - `atrium-ffmpeg-<version>-windows-x86_64.zip`: the four DLLs for Windows x86-64 (zlib built in).
